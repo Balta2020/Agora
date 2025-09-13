@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+https://lb6.strmd.top/secure/dzvukHrPZOOFqPvklEUAzyggBEnCzyby/alpha/stream/arsenal-vs-nottingham-forest/2/playlist.m3u8
+#EXTINF:-1, EVENTO 2
+https://lb1.strmd.top/secure/teIzbuwGpXErbBADTErTHvLNSMHhMVhK/alpha/stream/cagliari-vs-parma/2/playlist.m3u8
+#EXTINF:-1, EVENTO 3
+https://d3.merichunidya.com:1686/hls/usa.m3u8?md5=KkudfBKf9j7GHkFa48aEOg&expires=1757796586
+#EXTINF:-1, EVENTO 4
+https://broadcasthub.click/hls/HDTV7/index.m3u8?st=bFqPClbE7FwolataPAH8zw&e=1757800496
